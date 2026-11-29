@@ -4,8 +4,11 @@
   X-Frame-Options: SAMEORIGIN
   Permissions-Policy: camera=(), microphone=(), geolocation=()
 
-/assets/*
-  Cache-Control: public, max-age=2592000
+/assets/css/*
+  Cache-Control: public, max-age=3600, must-revalidate
 
-/favicon.ico
+/assets/js/*
+  Cache-Control: public, max-age=3600, must-revalidate
+
+/assets/img/*
   Cache-Control: public, max-age=2592000

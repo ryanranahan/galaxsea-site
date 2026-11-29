@@ -25,3 +25,7 @@ favicon.ico + icons, assets/img/og-image.jpg (link preview image), _headers (Clo
 ADDING A NEW BLOG POST
 Copy any file in /blog, change the title, description, date and text, then add
 it to blog/index.html, sitemap.xml, llms.txt and blog/feed.xml.
+
+UPDATING CSS OR JS
+Pages load assets/css/site.css?v=... and assets/js/site.js?v=... so browsers pick up
+changes. After editing either file, change the v= value on every page.
