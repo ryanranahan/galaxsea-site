@@ -49,4 +49,12 @@
     });
   }
   $$(".yr").forEach(y=>y.textContent=new Date().getFullYear());
+  // Glass header shadow on scroll
+  const hd=$("header.nav"); const onS=()=>hd&&hd.classList.toggle("scrolled",scrollY>8); addEventListener("scroll",onS,{passive:true}); onS();
+  // Subtle reveal on scroll
+  if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion: reduce)").matches){
+    const els=$$(".section .head,.line-card,.vendor,.sail,.deal,.dest a,.step,.bcard,.bfeat,.ship,.trust div,.feature,.split .art,.band");
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});
+    els.forEach((el,i)=>{if(el.getBoundingClientRect().top<innerHeight)return;el.classList.add("rv");el.style.transitionDelay=(i%3)*70+"ms";io.observe(el)});
+  }
 })();
