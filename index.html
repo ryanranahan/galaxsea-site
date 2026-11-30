@@ -27,7 +27,8 @@
 <link rel="alternate" type="application/rss+xml" title="Galaxsea Travel Blog" href="https://galaxseaeb.com/blog/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css?v=b1753ba0">
+<link rel="preload" as="image" type="image/webp" imagesrcset="assets/img/royal-caribbean-icon-of-the-seas-sunset-900.webp 900w, assets/img/royal-caribbean-icon-of-the-seas-sunset-1600.webp 1600w, assets/img/royal-caribbean-icon-of-the-seas-sunset-2400.webp 2400w" imagesizes="100vw" fetchpriority="high">
+<link rel="stylesheet" href="assets/css/site.css?v=f95138ce">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TravelAgency", "@id": "https://galaxseaeb.com/#agency", "name": "Galaxsea Cruises & Tours", "alternateName": "Galaxsea", "url": "https://galaxseaeb.com/", "logo": "https://galaxseaeb.com/assets/img/logo.png", "image": "https://galaxseaeb.com/assets/img/og-image.jpg", "telephone": "+1-732-613-8444", "description": "Travel agency specializing in Disney Cruise Line, Royal Caribbean and Princess Cruises, booking every major cruise line plus Walt Disney World, Adventures by Disney, Sandals and Palace Resorts.", "address": {"@type": "PostalAddress", "streetAddress": "PO Box 7444", "addressLocality": "Monroe", "addressRegion": "NJ", "postalCode": "08831", "addressCountry": "US"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "18:00"}], "areaServed": {"@type": "Country", "name": "United States"}, "knowsAbout": ["Disney Cruise Line", "Royal Caribbean", "Princess Cruises", "Carnival Cruise Line", "Viking", "Walt Disney World", "Adventures by Disney", "Sandals Resorts", "Palace Resorts", "All-inclusive resorts", "Alaska cruises", "Caribbean cruises"], "priceRange": "$$"}, {"@type": "WebSite", "@id": "https://galaxseaeb.com/#website", "url": "https://galaxseaeb.com/", "name": "Galaxsea Cruises & Tours", "publisher": {"@id": "https://galaxseaeb.com/#agency"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does Galaxsea Cruises & Tours do?", "acceptedAnswer": {"@type": "Answer", "text": "Galaxsea Cruises & Tours is a New Jersey travel agency that books every major cruise line, specializing in Disney Cruise Line, Royal Caribbean and Princess Cruises, plus Walt Disney World, Adventures by Disney, Sandals and Palace Resorts."}}, {"@type": "Question", "name": "Does it cost more to book a cruise with a travel agent?", "acceptedAnswer": {"@type": "Answer", "text": "No. Cruise lines and resorts pay the agency, so you pay the same price as booking direct, often with extra help finding current promotions."}}, {"@type": "Question", "name": "How do I get a cruise quote from Galaxsea?", "acceptedAnswer": {"@type": "Answer", "text": "Call 732-613-8444 Monday–Friday 9am–6pm ET, or fill in the quote form on the website. An advisor replies within one business day."}}]}]}</script>
 </head>
 <body>
@@ -76,9 +77,10 @@
 
   <div class="hero">
     <div class="hero-slides">
-      <div class="slide on"><svg viewBox="0 0 1600 700" preserveAspectRatio="xMidYMid slice"><rect width="1600" height="700" fill="url(#skySunset)"/><circle cx="1180" cy="400" r="90" fill="#F7E24C" opacity=".9"/><rect y="430" width="1600" height="270" fill="url(#seaDusk)"/><g opacity=".3" fill="#FFD39A"><rect x="1100" y="440" width="160" height="3"/><rect x="1080" y="460" width="200" height="3"/><rect x="1120" y="485" width="120" height="3"/></g><use href="#ship" transform="translate(860 360) scale(1.5)"/></svg></div>
-      <div class="slide"><svg viewBox="0 0 1600 700" preserveAspectRatio="xMidYMid slice"><rect width="1600" height="700" fill="url(#skyDay)"/><rect y="440" width="1600" height="260" fill="url(#seaTeal)"/><path d="M1050 450 q120 -60 260 0 z" fill="#F4D9A6"/><g fill="#1F7A4D"><path d="M1170 420 l6 -70 4 0 -4 70z"/><path d="M1178 352 q-40 -6 -60 20 q30 -14 60 -16z M1178 352 q40 -10 64 12 q-34 -8 -64 -10z M1178 352 q-20 -30 -50 -30 q30 10 50 32z"/></g><use href="#ship" transform="translate(300 370) scale(1.35)"/></svg></div>
-      <div class="slide"><svg viewBox="0 0 1600 700" preserveAspectRatio="xMidYMid slice"><rect width="1600" height="700" fill="url(#skyArctic)"/><path d="M0 460 L180 260 L300 380 L460 200 L620 400 L760 280 L900 440 Z" fill="#fff"/><path d="M0 460 L180 260 L240 330 L150 460Z M460 200 L520 270 L430 460 L400 460Z" fill="#C9DDEB"/><path d="M800 460 L980 300 L1100 400 L1260 240 L1440 420 L1600 330 L1600 460Z" fill="#5E7F98"/><rect y="450" width="1600" height="250" fill="url(#seaDay)"/><use href="#ship" transform="translate(940 380) scale(1.3)"/></svg></div>
+      <picture>
+        <source type="image/webp" srcset="assets/img/royal-caribbean-icon-of-the-seas-sunset-900.webp 900w, assets/img/royal-caribbean-icon-of-the-seas-sunset-1600.webp 1600w, assets/img/royal-caribbean-icon-of-the-seas-sunset-2400.webp 2400w" sizes="100vw">
+        <img class="hero-photo" src="assets/img/royal-caribbean-icon-of-the-seas-sunset-1600.jpg" srcset="assets/img/royal-caribbean-icon-of-the-seas-sunset-900.jpg 900w, assets/img/royal-caribbean-icon-of-the-seas-sunset-1600.jpg 1600w, assets/img/royal-caribbean-icon-of-the-seas-sunset-2400.jpg 2400w" sizes="100vw" width="1600" height="1419" alt="Royal Caribbean's Icon of the Seas sailing at sunset" fetchpriority="high">
+      </picture>
     </div>
     <div class="wrap">
       <span class="hero-tag"><b>★★★</b> Disney · Royal Caribbean · Princess specialists</span>
@@ -89,8 +91,7 @@
         <a href="deals.html" class="btn btn-ghost">See current offers</a>
       </div>
     </div>
-    <div class="dots" id="dots"></div>
-  </div>
+      </div>
 
   <div class="search"><div class="wrap">
     <form class="search-card" action="find-a-cruise.html" method="get">
