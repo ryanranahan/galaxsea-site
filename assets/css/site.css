@@ -589,3 +589,16 @@ header.nav.scrolled .brandlogo{height:56px}
 
 /* Wide comparison tables scroll sideways on small screens */
 .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+
+/* Homepage hero photo */
+.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 66%;display:block}
+@media (max-width:900px){.hero-photo{object-position:30% 64%}}
+
+/* Homepage cruise line card photos */
+.line-art picture{position:absolute;inset:0}
+.line-photo{width:100%;height:100%;object-fit:cover;display:block;transition:transform .9s var(--ease)}
+.line-photo.dcl{object-position:50% 62%}
+.line-photo.rc{object-position:20% 55%}
+.line-photo.sp{object-position:43% 55%}
+.line-card:hover .line-photo{transform:scale(1.06)}
+.line-art .badge{z-index:1}
