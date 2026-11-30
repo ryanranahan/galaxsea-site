@@ -599,5 +599,6 @@ header.nav.scrolled .brandlogo{height:56px}
 .line-photo{width:100%;height:100%;object-fit:cover;display:block;transition:transform .9s var(--ease)}
 .line-photo.dcl{object-position:50% 62%}
 .line-photo.rc{object-position:20% 55%}
+.line-photo.sp{object-position:43% 55%}
 .line-card:hover .line-photo{transform:scale(1.06)}
 .line-art .badge{z-index:1}
